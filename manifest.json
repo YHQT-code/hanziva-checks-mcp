@@ -1,0 +1,42 @@
+{
+  "manifest_version": "0.3",
+  "name": "hanziva-checks-mcp",
+  "display_name": "HANZIVA Checks MCP",
+  "version": "0.1.0",
+  "description": "Check branching stories and compare FileLedger manifests in your MCP client.",
+  "author": {
+    "name": "HANZIVA Labs contributors",
+    "url": "https://yhqt-code.github.io/hanziva-labs/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YHQT-code/hanziva-checks-mcp.git"
+  },
+  "documentation": "https://github.com/YHQT-code/hanziva-checks-mcp#readme",
+  "support": "https://github.com/YHQT-code/hanziva-checks-mcp/issues",
+  "server": {
+    "type": "node",
+    "entry_point": "src/server.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/src/server.mjs"]
+    }
+  },
+  "tools": [
+    {
+      "name": "storygraph_check",
+      "description": "Check supplied StoryGraph JSON or static Twee for broken links and dead ends."
+    },
+    {
+      "name": "bundlediff_compare",
+      "description": "Compare two supplied FileLedger manifests and summarize file changes."
+    }
+  ],
+  "keywords": ["interactive-fiction", "twee", "file-manifest", "sha256"],
+  "license": "MIT",
+  "compatibility": {
+    "runtimes": {
+      "node": ">=24.0.0"
+    }
+  }
+}

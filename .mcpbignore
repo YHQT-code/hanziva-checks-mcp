@@ -1,0 +1,7 @@
+.env*
+.github/
+.mcpbignore
+*.mcpb
+*.tgz
+SHA256SUMS
+test/

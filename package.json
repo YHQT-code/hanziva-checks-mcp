@@ -1,0 +1,44 @@
+{
+  "name": "hanziva-checks-mcp",
+  "version": "0.1.0",
+  "description": "Local MCP tools for checking branching stories and comparing FileLedger manifests",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "hanziva-checks-mcp": "./src/server.mjs"
+  },
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YHQT-code/hanziva-checks-mcp.git"
+  },
+  "homepage": "https://github.com/YHQT-code/hanziva-checks-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/YHQT-code/hanziva-checks-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "twee",
+    "interactive-fiction",
+    "file-manifest",
+    "sha256"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "hanziva-bundlediff": "https://github.com/YHQT-code/hanziva-bundlediff/releases/download/npm-v0.1.0/hanziva-bundlediff-0.1.0.tgz",
+    "hanziva-storygraph-check": "https://github.com/YHQT-code/hanziva-storygraph/releases/download/npm-v0.1.0/hanziva-storygraph-check-0.1.0.tgz",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.4.0"
+  }
+}
