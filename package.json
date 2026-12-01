@@ -1,7 +1,7 @@
 {
   "name": "hanziva-checks-mcp",
-  "version": "0.1.0",
-  "description": "Local MCP tools for checking branching stories and comparing FileLedger manifests",
+  "version": "0.2.0",
+  "description": "Local MCP tools for branching stories, FileLedger manifests, and CSV join audits",
   "type": "module",
   "license": "MIT",
   "bin": {
@@ -30,7 +30,9 @@
     "twee",
     "interactive-fiction",
     "file-manifest",
-    "sha256"
+    "sha256",
+    "csv",
+    "csv-join"
   ],
   "dependencies": {
     "@modelcontextprotocol/server": "2.4.0",

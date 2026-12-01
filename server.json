@@ -1,17 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.YHQT-code/hanziva-checks-mcp",
-  "description": "Check branching stories and compare FileLedger manifests in your MCP client.",
+  "description": "Check branching stories, compare FileLedger manifests, and audit CSV joins.",
   "repository": {
     "url": "https://github.com/YHQT-code/hanziva-checks-mcp",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "0.2.0",
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/YHQT-code/hanziva-checks-mcp/releases/download/v0.1.0/hanziva-checks-mcp-0.1.0.mcpb",
-      "fileSha256": "24a6b823b1cea259b852dada9195190dd9997a9f6f7201112d33714840339607",
+      "identifier": "https://github.com/YHQT-code/hanziva-checks-mcp/releases/download/v0.2.0/hanziva-checks-mcp-0.2.0.mcpb",
+      "fileSha256": "3e81ffce63bf49a9bb85ee01c9e09b232484805792b65d6088f6d01bd8f72b4d",
       "transport": {
         "type": "stdio"
       }

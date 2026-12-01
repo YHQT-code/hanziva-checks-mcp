@@ -2,8 +2,8 @@
   "manifest_version": "0.3",
   "name": "hanziva-checks-mcp",
   "display_name": "HANZIVA Checks MCP",
-  "version": "0.1.0",
-  "description": "Check branching stories and compare FileLedger manifests in your MCP client.",
+  "version": "0.2.0",
+  "description": "Check branching stories, compare FileLedger manifests, and audit CSV joins.",
   "author": {
     "name": "HANZIVA Labs contributors",
     "url": "https://yhqt-code.github.io/hanziva-labs/"
@@ -19,7 +19,9 @@
     "entry_point": "src/server.mjs",
     "mcp_config": {
       "command": "node",
-      "args": ["${__dirname}/src/server.mjs"]
+      "args": [
+        "${__dirname}/src/server.mjs"
+      ]
     }
   },
   "tools": [
@@ -30,9 +32,20 @@
     {
       "name": "bundlediff_compare",
       "description": "Compare two supplied FileLedger manifests and summarize file changes."
+    },
+    {
+      "name": "csv_join_audit",
+      "description": "Estimate join output and find duplicate or unmatched keys in two supplied CSV texts."
     }
   ],
-  "keywords": ["interactive-fiction", "twee", "file-manifest", "sha256"],
+  "keywords": [
+    "interactive-fiction",
+    "twee",
+    "file-manifest",
+    "sha256",
+    "csv",
+    "csv-join"
+  ],
   "license": "MIT",
   "compatibility": {
     "runtimes": {
