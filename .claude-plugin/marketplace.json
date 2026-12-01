@@ -1,0 +1,14 @@
+{
+  "name": "hanziva-labs",
+  "owner": {
+    "name": "HANZIVA Labs"
+  },
+  "plugins": [
+    {
+      "name": "hanziva-checks",
+      "description": "Check branching stories, compare FileLedger manifests, and audit CSV joins.",
+      "version": "0.2.0",
+      "source": "./plugins/hanziva-checks"
+    }
+  ]
+}

@@ -6,6 +6,40 @@ Check branching stories, compare file manifests, and audit CSV joins from an MCP
 - **Check a delivery.** Compare the SHA-256 entries in two FileLedger manifests. Get a count of added, removed, modified, and unchanged files. Request individual rows when you need more detail.
 - **Audit a CSV join.** Estimate how many rows a join will produce and spot duplicate keys that multiply its matches.
 
+## Install as an editor plugin
+
+Register the `hanziva-labs` marketplace from this public GitHub repository. The plugin launches the pinned HANZIVA Checks v0.2.0 package locally over stdio using `npx --ignore-scripts`. It needs Node.js 24 or later and npm on the client's `PATH`. First launch can download the package and its dependencies. [Pinned release](https://github.com/YHQT-code/hanziva-checks-mcp/releases/tag/v0.2.0)
+
+### Claude Code
+
+```sh
+claude plugin marketplace add YHQT-code/hanziva-checks-mcp
+claude plugin install hanziva-checks@hanziva-labs
+claude plugin list
+```
+
+### GitHub Copilot CLI
+
+```sh
+copilot plugin marketplace add YHQT-code/hanziva-checks-mcp
+copilot plugin install hanziva-checks@hanziva-labs
+copilot plugin list
+```
+
+### Codex CLI
+
+Use this path when `codex plugin marketplace --help` is available in your version. The direct `codex mcp add` setup is documented below.
+
+```sh
+codex plugin marketplace add YHQT-code/hanziva-checks-mcp
+codex plugin add hanziva-checks@hanziva-labs
+codex plugin list --marketplace hanziva-labs
+```
+
+Start a new session after installing. If your client shows an MCP server review, check the command and package URL before approving it.
+
+For marketplace updates and removal, see your client’s documentation. [Claude Code](https://code.claude.com/docs/en/plugins/create-marketplace) · [GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/plugins-finding-installing)
+
 ## Connect an MCP client
 
 Use Node.js 24 or later and npm to install the pinned GitHub Release package. [Official MCP Registry listing](https://registry.modelcontextprotocol.io/?q=hanziva-checks-mcp)

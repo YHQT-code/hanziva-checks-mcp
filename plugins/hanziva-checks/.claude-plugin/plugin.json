@@ -1,0 +1,6 @@
+{
+  "name": "hanziva-checks",
+  "description": "Check branching stories, compare FileLedger manifests, and audit CSV joins.",
+  "version": "0.2.0",
+  "mcpServers": "./.mcp.json"
+}
