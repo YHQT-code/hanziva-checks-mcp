@@ -53,6 +53,14 @@ gemini extensions list
 gemini mcp list
 ```
 
+If Gemini CLI cannot clone the repository, clone it with Git and install the local checkout.
+
+```sh
+git clone https://github.com/YHQT-code/hanziva-checks-mcp.git
+gemini extensions install ./hanziva-checks-mcp
+gemini mcp list
+```
+
 Google continues to support model access through Gemini CLI for eligible enterprise licenses and paid API credentials. Google directs personal Gemini Code Assist and Google AI Pro or Ultra users to Antigravity CLI. [Manage Gemini CLI extensions](https://geminicli.com/docs/extensions/reference/#manage-extensions) · [Google's migration announcement](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)
 
 Start a new session after installing. If your client shows an MCP server review, check the command and package URL before approving it.
