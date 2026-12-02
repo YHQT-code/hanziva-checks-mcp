@@ -36,8 +36,6 @@
   ],
   "dependencies": {
     "@modelcontextprotocol/server": "2.4.0",
-    "hanziva-bundlediff": "https://github.com/YHQT-code/hanziva-bundlediff/releases/download/npm-v0.1.0/hanziva-bundlediff-0.1.0.tgz",
-    "hanziva-storygraph-check": "https://github.com/YHQT-code/hanziva-storygraph/releases/download/npm-v0.1.0/hanziva-storygraph-check-0.1.0.tgz",
     "zod": "4.6.7"
   },
   "devDependencies": {

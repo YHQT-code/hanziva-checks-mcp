@@ -1,7 +1,7 @@
 import { Buffer } from 'node:buffer';
-import { compareManifests, parseManifest } from 'hanziva-bundlediff/src/compare.mjs';
-import { inspectStory } from 'hanziva-storygraph-check/workbench/checker.mjs';
-import { parseTwee, tweePassageName } from 'hanziva-storygraph-check/workbench/twee.mjs';
+import { compareManifests, parseManifest } from './vendor/bundlediff-compare.mjs';
+import { inspectStory } from './vendor/storygraph-checker.mjs';
+import { parseTwee, tweePassageName } from './vendor/storygraph-twee.mjs';
 import { auditCSVJoin } from './vendor/csv-join-audit.mjs';
 import { parseCSV } from './vendor/csv-parse.mjs';
 
