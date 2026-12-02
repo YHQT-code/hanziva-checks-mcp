@@ -1,0 +1,14 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "hanziva-checks",
+  "displayName": "HANZIVA Checks",
+  "version": "0.2.0",
+  "description": "Audit CSV joins, validate branching stories, and compare FileLedger manifests through a local MCP server.",
+  "author": {
+    "name": "HANZIVA Labs",
+    "url": "https://yhqt-code.github.io/hanziva-labs/"
+  },
+  "homepage": "https://github.com/YHQT-code/hanziva-checks-mcp#install-as-an-editor-plugin",
+  "repository": "https://github.com/YHQT-code/hanziva-checks-mcp",
+  "license": "MIT"
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "local": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "--ignore-scripts",
+        "--package=https://github.com/YHQT-code/hanziva-checks-mcp/releases/download/v0.2.0/hanziva-checks-mcp-0.2.0.tgz",
+        "hanziva-checks-mcp"
+      ]
+    }
+  }
+}

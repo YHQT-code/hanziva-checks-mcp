@@ -1,0 +1,17 @@
+{
+  "name": "hanziva-checks",
+  "version": "0.2.0",
+  "description": "Check branching stories, compare FileLedger manifests, and audit CSV joins with a local MCP server.",
+  "mcpServers": {
+    "hanziva-checks": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "--ignore-scripts",
+        "--package=https://github.com/YHQT-code/hanziva-checks-mcp/releases/download/v0.2.0/hanziva-checks-mcp-0.2.0.tgz",
+        "hanziva-checks-mcp"
+      ],
+      "timeout": 60000
+    }
+  }
+}

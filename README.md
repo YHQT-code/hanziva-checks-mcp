@@ -8,7 +8,7 @@ Check branching stories, compare file manifests, and audit CSV joins from an MCP
 
 ## Install as an editor plugin
 
-Register the `hanziva-labs` marketplace from this public GitHub repository. The plugin launches the pinned HANZIVA Checks v0.2.0 package locally over stdio using `npx --ignore-scripts`. It needs Node.js 24 or later and npm on the client's `PATH`. First launch can download the package and its dependencies. [Pinned release](https://github.com/YHQT-code/hanziva-checks-mcp/releases/tag/v0.2.0)
+Use this public GitHub repository to install the plugin. It launches the pinned HANZIVA Checks v0.2.0 package locally over stdio using `npx --ignore-scripts`. It needs Node.js 24 or later and npm on the client's `PATH`. First launch can download the package and its dependencies. [Pinned release](https://github.com/YHQT-code/hanziva-checks-mcp/releases/tag/v0.2.0)
 
 ### Claude Code
 
@@ -35,6 +35,25 @@ codex plugin marketplace add YHQT-code/hanziva-checks-mcp
 codex plugin add hanziva-checks@hanziva-labs
 codex plugin list --marketplace hanziva-labs
 ```
+
+### Antigravity CLI
+
+```sh
+agy plugin install https://github.com/YHQT-code/hanziva-checks-mcp
+agy plugin list
+```
+
+Antigravity loads the server as `hanziva-checks_local`. [Manage Antigravity plugins](https://antigravity.google/docs/marketplace?tab=cli)
+
+### Gemini CLI
+
+```sh
+gemini extensions install https://github.com/YHQT-code/hanziva-checks-mcp
+gemini extensions list
+gemini mcp list
+```
+
+Google continues to support model access through Gemini CLI for eligible enterprise licenses and paid API credentials. Google directs personal Gemini Code Assist and Google AI Pro or Ultra users to Antigravity CLI. [Manage Gemini CLI extensions](https://geminicli.com/docs/extensions/reference/#manage-extensions) · [Google's migration announcement](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)
 
 Start a new session after installing. If your client shows an MCP server review, check the command and package URL before approving it.
 
