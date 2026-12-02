@@ -47,17 +47,12 @@ Antigravity loads the server as `hanziva-checks_local`. [Manage Antigravity plug
 
 ### Gemini CLI
 
-```sh
-gemini extensions install https://github.com/YHQT-code/hanziva-checks-mcp
-gemini extensions list
-gemini mcp list
-```
-
-If Gemini CLI cannot clone the repository, clone it with Git and install the local checkout.
+Clone the public repository with Git, then install the local checkout.
 
 ```sh
-git clone https://github.com/YHQT-code/hanziva-checks-mcp.git
+git clone --depth=1 https://github.com/YHQT-code/hanziva-checks-mcp.git
 gemini extensions install ./hanziva-checks-mcp
+gemini extensions list
 gemini mcp list
 ```
 
